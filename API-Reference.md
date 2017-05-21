@@ -3,8 +3,8 @@ This page contains the entire API reference. Please refer to the examples for wo
 ## KX022-1020
   * Public member variables:
     * `float KX022_1020::x` X-axis acceleration in g force.  
-    * `float KX022_1020::y` y-axis acceleration in g force.  
-    * `float KX022_1020::z` z-axis acceleration in g force.
+    * `float KX022_1020::y` Y-axis acceleration in g force.  
+    * `float KX022_1020::z` Z-axis acceleration in g force.
 
   * Public member functions:
     * `KX022_1020::KX022_1020(uint8_t intNum, uint8_t address)` The default constructor.
