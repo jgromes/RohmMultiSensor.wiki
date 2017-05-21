@@ -1,4 +1,3 @@
-# Interrupts
 Most I2C sensors in this library have hardware interrupt support. To use them properly, you will have to set up correctly both the shield (the hardware) and the library (the software).
 
 ## Hardware Setup
