@@ -1,6 +1,6 @@
 ## Overview
 [Home](https://github.com/jgromes/RohmMultiSensor/wiki)  
-[Basics]()  
+[Basics](https://github.com/jgromes/RohmMultiSensor/wiki/Basics)  
 [Interrupts](https://github.com/jgromes/RohmMultiSensor/wiki/Interrupts)  
 [Tips and Tricks](https://github.com/jgromes/RohmMultiSensor/wiki/Tips-and-Tricks)  
 [License](https://github.com/jgromes/RohmMultiSensor/wiki/License)  
