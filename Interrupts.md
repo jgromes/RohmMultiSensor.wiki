@@ -22,7 +22,7 @@ When you want to use interrupt for certain sensor, first you will have to determ
 * INTR5 and INT5 are connected to I2C_3
 
 ## Software Setup
-The library interrupt setting follows the same basic principle for every sensor. When creating a new sensor class instance, you can either provide interrupt number, leave a blank or disable interrupts for sensor on which they are optional. The interrupt number is a keyword in the library, use `INT_0` for Arduino interrupt 0 or `INT_1` for Arduino interrupt 1. If you want to disable interrupts for that sensor, use the keyword `INT_NONE`. If you do not provide anything, it will default to `INT_0`.
+The library interrupt setting follows the same basic principle for every sensor. When creating a new sensor class instance, you can either provide interrupt number, leave a blank or disable interrupts for sensor on which they are optional. The interrupt number is a keyword in the library, use `INT_0` for Arduino interrupt 0 or `INT_1` for Arduino interrupt 1. If you want to disable interrupts for that sensor, use the keyword `INT_NONE`. If you do not provide anything, it will default to `INT_NONE`!
 
 The second step is to create an interrupt service routine (ISR) in the Arduino sketch. ISR a short function that is called each time the interrupt is activated. It takes no arguments, shouldn't return anything and should be as fast as possible. Examples of this are in the `examples` folder included with the library.
 
