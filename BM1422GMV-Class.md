@@ -8,7 +8,7 @@
   
     `address = BM1422GMV_DEVICE_ADDRESS_L` Default value, the default I2C address.  
     `address = BM1422GMV_DEVICE_ADDRESS_H` The sensor I2C adress in case the pin ADDR is set to HIGH.  
-    `intNum = INT_NONE` Default value, disable interrupts for this sensors. This setting is not allowed for this sensor!
+    `intNum = INT_NONE` Default value, disable interrupts for this sensors. This setting is not allowed for this sensor!  
     `intNum = INT_0` The connected Arduino interrupt is interrupt 0. Note that this is NOT the Arduino pin number!  
     `intNum = INT_1` The connected Arduino interrupt is interrupt 1. Note that this is NOT the Arduino pin number!
     
