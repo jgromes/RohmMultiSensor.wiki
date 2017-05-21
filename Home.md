@@ -4,7 +4,7 @@
 
 **IMPORTANT: If you got here from the [Lightweight Arduino Library for ROHM Sensor Evaluation Kit](http://www.deviceplus.com/how-tos/arduino-guide/lightweight-arduino-library-for-rohm-sensor-evaluation-kit) article over on DevicePlus, there were major API changes, namely in the interrupts and in the way measurements are done. Unlike the article, this wiki will stay as up-to-date as possible, so please use this wiki as your reference.**
 
-DISCLAIMER: This library is provided 'AS IS'. See License for details.
+DISCLAIMER: This library is provided 'AS IS'. See [License](https://github.com/jgromes/RohmMultiSensor/wiki/License) for details.
 
 This library is an alternative to the libraries provided by ROHM. See [ROHM webpage](http://www.rohm.com/web/global/sensor-shield-support) for details on the ROHM Sensor Evaluation Kit.
 
