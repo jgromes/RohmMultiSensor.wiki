@@ -1,4 +1,3 @@
-# API Reference
 This page contains the entire API reference. Please refer to the examples for working examples on how to use the sensors.
 
 ## KX022-1020
@@ -128,3 +127,51 @@ This page contains the entire API reference. Please refer to the examples for wo
     * `uint8_t BD7411G::init(void)` The initialization function. Returns 0 on successful initialization, 1 on failure.
     
     * `uint8_t BD7411G::measure(void)` The measurement function. Returns 0 if the public measurement variable was successfully updated, 1 if not.
+
+## BD1020HFV
+  * Public member variables:
+    * `bool BD1020HFV::t` Temperature in degrees Celsius.  
+
+  * Public member functions:
+    * `BD1020HFV::BD1020HFV(uint8_t position)` The default constructor.
+  
+      `position = ANALOG_1` Default value, in case the sensor is connected to ANALOG_1 pin header on the shield.  
+      `position = ANALOG_2` In case the sensor is connected to ANALOG_2 pin header on the shield.
+  
+    * `uint8_t BD1020HFV::init(void)` The initialization function. Returns 0 on successful initialization, 1 on failure.
+    
+    * `uint8_t BD1020HFV::measure(void)` The measurement function. Returns 0 if the public measurement variable was successfully updated, 1 if not.
+
+## ML8511A
+  * Public member variables:
+    * `bool ML8511A::uv` UV radiation intensity in mW/cm^2  
+
+  * Public member functions:
+    * `ML8511A::ML8511A(uint8_t position)` The default constructor.
+  
+      `position = ANALOG_1` Default value, in case the sensor is connected to ANALOG_1 pin header on the shield.  
+      `position = ANALOG_2` In case the sensor is connected to ANALOG_2 pin header on the shield.
+  
+    * `uint8_t ML8511A::init(void)` The initialization function. Returns 0 on successful initialization, 1 on failure.
+    
+    * `uint8_t ML8511A::measure(void)` The measurement function. Returns 0 if the public measurement variable was successfully updated, 1 if not.
+
+## BH1790GLC
+  * Public member variables:
+    * `int BH1790GLC::ledOn` LED-on data  
+    * `int BH1790GLC::ledOff` LED-off data
+
+  * Public member functions:
+    * `BH1790GLC::BH1790GLC(uint8_t address)` The default constructor.
+  
+      `address = BH1790GLC_DEVICE_ADDRESS` Default value, the default I2C address.
+  
+    * `uint8_t BH1790GLC::init(uint8_t readCycle, uint8_t ledCurrent)` The initialization function. Returns 0 on successful initialization, 1 on failure.
+  
+      `readCycle = BH1790GLC_RCYCLE_32_HZ` Default value, this is the maximum frequency at which you can access the data (32 Hz).  
+      `readCycle = BH1790GLC_RCYCLE_64_HZ` 64 Hz data access frequency. See Tips and Tricks for details.  
+      `ledCurrent = BH1790GLC_LED_CURRENT_6_MA` Default value, the current for the LED diodes is 6 mA.  
+      `ledCurrent = BH1790GLC_LED_CURRENT_<n>_MA` Other possible values in mA, see `/sensors/BH1790GLC.cpp` for details.
+    
+    * `uint8_t  BH1790GLC::measure(void)` The measurement function. Returns 0 if the public measurement variables were successfully updated, 1 if not.
+  
