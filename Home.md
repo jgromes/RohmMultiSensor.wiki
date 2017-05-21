@@ -2,6 +2,8 @@
 
 ## Arduino library for ROHM Sensor Evaluation Kit
 
+**IMPORTANT: If you got here from the [Lightweight Arduino Library for ROHM Sensor Evaluation Kit](http://www.deviceplus.com/how-tos/arduino-guide/lightweight-arduino-library-for-rohm-sensor-evaluation-kit) article over on DevicePlus, there were major API changes, namely in the interrupts and in the way measurements are done. Unlike the article, this wiki will stay as up-to-date as possible, so please use this wiki as your reference.**
+
 DISCLAIMER: This library is provided 'AS IS'. See License for details.
 
 This library is an alternative to the libraries provided by ROHM. See [ROHM webpage](http://www.rohm.com/web/global/sensor-shield-support) for details on the ROHM Sensor Evaluation Kit.
@@ -14,7 +16,7 @@ Furthemore, RohmMultiSensor is a single library, as opposed to ROHM-provided one
 
 Finally, this library is compliant with Arduino IDE 1.5 specification.
 
-## Supported sensors
+## Supported Sensors
 The following is a list of currently supported sensors:
 
 * [KX022-1020](http://www.rohm.com/web/global/sensor-shield-support/accelerometer)
