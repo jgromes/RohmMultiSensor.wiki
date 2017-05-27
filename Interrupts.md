@@ -7,7 +7,7 @@ Before you can use the interrupts in code, you have to connected the sensor inte
 * J4 - connection to Arduino interrupt 1 (digital pin 3)  
 * J16 - enabling external pull-up for certain sensors
 
-<img src="https://github.com/jgromes/RohmMultiSensor/blob/master/doc/png/Interrupts_0.png" height="60%" width="60%">
+<img src="https://github.com/jgromes/RohmMultiSensor/blob/master/extras/doc/png/Interrupts_0.png" height="60%" width="60%">
 
 In the kit, there are two types of sensors:
 
@@ -18,19 +18,19 @@ In the kit, there are two types of sensors:
 When you want to use interrupt for a specific sensor, first you will have to determine, which type of sensor you are using. Then, insert the sensor to one of the I2C slots. Finally, short the correct pins on J3 to use Arduino interrupt 0 (or J4 to use Arduino interrupt 1). The mapping is:
 
 * INTR1 and INT1 are connected to I2C_1  
-  <img src="https://github.com/jgromes/RohmMultiSensor/blob/master/doc/png/Interrupts_1.png" height="40%" width="40%">  
+  <img src="https://github.com/jgromes/RohmMultiSensor/blob/master/extras/doc/png/Interrupts_1.png" height="40%" width="40%">  
 
 * INTR2 and INT2 are connected to I2C_4  
-  <img src="https://github.com/jgromes/RohmMultiSensor/blob/master/doc/png/Interrupts_2.png" height="40%" width="40%">  
+  <img src="https://github.com/jgromes/RohmMultiSensor/blob/master/extras/doc/png/Interrupts_2.png" height="40%" width="40%">  
 
 * INTR3 and INT3 are connected to I2C_2  
-  <img src="https://github.com/jgromes/RohmMultiSensor/blob/master/doc/png/Interrupts_3.png" height="40%" width="40%">  
+  <img src="https://github.com/jgromes/RohmMultiSensor/blob/master/extras/doc/png/Interrupts_3.png" height="40%" width="40%">  
 
 * INTR4 and INT4 are connected to I2C_5  
-  <img src="https://github.com/jgromes/RohmMultiSensor/blob/master/doc/png/Interrupts_4.png" height="40%" width="40%">  
+  <img src="https://github.com/jgromes/RohmMultiSensor/blob/master/extras/doc/png/Interrupts_4.png" height="40%" width="40%">  
 
 * INTR5 and INT5 are connected to I2C_3  
-  <img src="https://github.com/jgromes/RohmMultiSensor/blob/master/doc/png/Interrupts_5.png" height="40%" width="40%">  
+  <img src="https://github.com/jgromes/RohmMultiSensor/blob/master/extras/doc/png/Interrupts_5.png" height="40%" width="40%">  
 
 ## Software Setup
 The library interrupt setting follows the same basic principle for every sensor. When creating a new sensor class instance, you can either provide interrupt number, leave a blank or disable interrupts for sensor on which they are optional. The interrupt number is a keyword in the library, use `INT_0` for Arduino interrupt 0 or `INT_1` for Arduino interrupt 1. If you want to disable interrupts for that sensor, use the keyword `INT_NONE`. If you do not provide anything, it will default to `INT_NONE`!
