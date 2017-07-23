@@ -1,7 +1,7 @@
 Most I2C sensors in this library have hardware interrupt support. To use them properly, you will have to set up correctly both the shield (the hardware) and the library (the software).
 
 ## Hardware Setup
-Before you can use the interrupts in code, you have to connected the sensor interrupt pin (usually marked `INT` or `DRDY`) to the external interrupt pin on Arduino. The shield has 2-row pin headers on one side, marked J3, J4 and J16.
+Before you can use the interrupts in code, you have to connect the sensor interrupt pin (usually marked `INT` or `DRDY`) to the external interrupt pin on Arduino. The shield has 2-row pin headers on one side, marked J3, J4 and J16.
 
 * J3 - connection to Arduino interrupt 0 (digital pin 2)  
 * J4 - connection to Arduino interrupt 1 (digital pin 3)  
